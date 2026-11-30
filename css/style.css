@@ -1117,3 +1117,20 @@ body.playing #lootPop { top: 104px; }
 .counter .ckey { font-size: 26px; font-style: normal; width: 40px; text-align: center; }
 .counter .ckey.t1 { filter: hue-rotate(-40deg); } .counter .ckey.t2 { filter: hue-rotate(160deg); } .counter .ckey.t3 { filter: saturate(2); }
 .counter .fi span { display: block; }
+
+/* ---- new-player funnel (Admin Hub) and the after-stage feedback row ---- */
+.adminhub .funnel .ath, .adminhub .funnel .atr { grid-template-columns: 2.2fr .8fr 1.6fr 1.3fr 1.3fr; }
+.ptbar { display: inline-block; vertical-align: middle; height: 8px; width: calc(var(--w) * 0.7); min-width: 2px; max-width: 70%; border-radius: 4px; background: linear-gradient(90deg, #8fe9ff, #6b8cff); margin-right: 6px; }
+.adminhub .glog.fb p { margin: 4px 0 0; color: #e8f0ff; white-space: pre-wrap; }
+.adminhub .glog.fb.down { border-left: 3px solid #ff7a7a; padding-left: 8px; }
+.adminhub .glog.fb.up { border-left: 3px solid #7affb0; padding-left: 8px; }
+.ptask { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 10px 0 4px; padding: 8px 10px; border-radius: 10px; background: rgba(143, 233, 255, 0.06); border: 1px solid rgba(143, 233, 255, 0.18); font-size: 13px; color: #b9c6dc; }
+.ptask > span { flex: 1; min-width: 160px; }
+.ptask small { opacity: .7; }
+.ptask button { min-width: 0; padding: 4px 10px; font-size: 15px; }
+.ptask button.sel, .ptform button.sel { border-color: #8fe9ff; background: rgba(143, 233, 255, 0.18); }
+.ptask .ptx { font-size: 12px; opacity: .6; }
+.ptask .ptnote { flex-basis: 100%; display: flex; gap: 6px; }
+.ptask .ptnote[hidden] { display: none; }
+.ptask textarea, .ptform textarea { flex: 1; width: 100%; box-sizing: border-box; min-height: 54px; resize: vertical; background: rgba(10, 14, 24, 0.9); color: #e8f0ff; border: 1px solid rgba(143, 233, 255, 0.35); border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 13px; }
+.ptform textarea { min-height: 100px; margin: 8px 0; }
