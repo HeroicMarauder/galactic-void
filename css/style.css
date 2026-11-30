@@ -1112,3 +1112,8 @@ body.playing #lootPop { top: 104px; }
 /* skills that don't fit your weapon */
 .gslot .wbad { display: block; color: #ff8a96; font-size: 10px; margin-top: 2px; }
 .pick em .wno { color: #ff8a96; font-style: normal; } .pick em .wok { color: #7dffb0; font-style: normal; }
+/* mission counter */
+.counter .ctr { align-items: center; } .counter .ctr.sel { border-color: #7dffb0; background: rgba(125,255,176,0.06); }
+.counter .ckey { font-size: 26px; font-style: normal; width: 40px; text-align: center; }
+.counter .ckey.t1 { filter: hue-rotate(-40deg); } .counter .ckey.t2 { filter: hue-rotate(160deg); } .counter .ckey.t3 { filter: saturate(2); }
+.counter .fi span { display: block; }
