@@ -1144,3 +1144,5 @@ body.playing #lootPop { top: 104px; }
 #prologue .pfoot { position: absolute; bottom: 28px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 18px; }
 #prologue .pdots { display: flex; gap: 6px; } #prologue .pdots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.18); } #prologue .pdots i.on { background: #ff4f6a; }
 #prologue .pskip { background: transparent; border: 1px solid rgba(255, 255, 255, 0.25); color: #c9c3d6; padding: 6px 14px; border-radius: 8px; font: inherit; font-size: 13px; min-width: 0; }
+.decide button small { display: block; margin-top: 3px; font-size: 12px; opacity: .8; font-weight: 500; }
+.decide p { line-height: 1.5; }
