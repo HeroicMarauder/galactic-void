@@ -184,6 +184,8 @@ body.touch.playing #touch { display: block; }
 .tb.s1 { width: calc(var(--u) * 62); height: calc(var(--u) * 62); right: calc(var(--u) * 234); bottom: calc(var(--u) * 16); }
 .tb.s2 { width: calc(var(--u) * 62); height: calc(var(--u) * 62); right: calc(var(--u) * 212); bottom: calc(var(--u) * 112); }
 .tb.s3 { width: calc(var(--u) * 62); height: calc(var(--u) * 62); right: calc(var(--u) * 106); bottom: calc(var(--u) * 132); }
+.tb.time { display: none; width: calc(var(--u) * 46); height: calc(var(--u) * 46); right: calc(var(--u) * 300); bottom: calc(var(--u) * 222); border-color: rgba(143, 227, 255, 0.7); }
+body.gv-time .tb.time { display: block; }
 .tb.act { width: calc(var(--u) * 46); height: calc(var(--u) * 46); right: calc(var(--u) * 300); bottom: calc(var(--u) * 166); border-color: rgba(255, 180, 70, 0.6); }
 #flasks { position: absolute; left: calc(14px + env(safe-area-inset-left)); bottom: calc(14px + env(safe-area-inset-bottom) + var(--u) * 140); display: flex; gap: 10px; pointer-events: none; }
 .tb.fl { position: relative; width: calc(var(--u) * 46); height: calc(var(--u) * 46); font-size: calc(var(--u) * 18); }
