@@ -1134,3 +1134,13 @@ body.playing #lootPop { top: 104px; }
 .ptask .ptnote[hidden] { display: none; }
 .ptask textarea, .ptform textarea { flex: 1; width: 100%; box-sizing: border-box; min-height: 54px; resize: vertical; background: rgba(10, 14, 24, 0.9); color: #e8f0ff; border: 1px solid rgba(143, 233, 255, 0.35); border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 13px; }
 .ptform textarea { min-height: 100px; margin: 8px 0; }
+
+/* ---- the prologue: the saga's opening, once, before the first drop ---- */
+#prologue { position: fixed; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(ellipse at 50% 55%, rgba(60, 24, 40, 0.55), rgba(2, 3, 8, 0.98) 70%), #020308; opacity: 0; transition: opacity .7s ease; cursor: pointer; }
+#prologue.show { opacity: 1; } #prologue.out { opacity: 0; }
+#prologue .pcard { max-width: min(760px, 86vw); text-align: center; font-size: clamp(18px, 2.4vw, 27px); line-height: 1.55; color: #e9e2f2; letter-spacing: .01em; opacity: 0; transform: translateY(10px); transition: opacity .9s ease, transform 1.2s ease; text-shadow: 0 0 24px rgba(255, 120, 150, 0.18); }
+#prologue .pcard.on { opacity: 1; transform: none; }
+#prologue .pcard b { display: block; margin-top: 28px; font-size: clamp(28px, 4.4vw, 52px); letter-spacing: .32em; color: #fff; font-weight: 800; text-shadow: 0 0 30px rgba(255, 79, 106, 0.55); }
+#prologue .pfoot { position: absolute; bottom: 28px; left: 0; right: 0; display: flex; justify-content: center; align-items: center; gap: 18px; }
+#prologue .pdots { display: flex; gap: 6px; } #prologue .pdots i { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.18); } #prologue .pdots i.on { background: #ff4f6a; }
+#prologue .pskip { background: transparent; border: 1px solid rgba(255, 255, 255, 0.25); color: #c9c3d6; padding: 6px 14px; border-radius: 8px; font: inherit; font-size: 13px; min-width: 0; }
