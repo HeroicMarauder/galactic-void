@@ -1188,3 +1188,13 @@ button.liked { border-color: #ff8ad8; color: #ffb3e6; background: rgba(255, 138,
 .atlas .tnode span { font-size: 12px; color: #c7cfdf; } .atlas .tnode i { font-style: normal; font-size: 11px; color: #ffc46b; }
 .atlas .tnode.on { border-color: #ffc46b; background: rgba(255,196,107,0.12); }
 @media (max-width: 760px) { .atlas .acols, .atlas .atree { grid-template-columns: 1fr; } }
+
+/* the Satchel */
+.satchel .slist { display: flex; flex-direction: column; gap: 8px; max-height: 58vh; overflow-y: auto; padding-right: 4px; }
+.satchel .sitem { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: start; padding: 10px 12px; border-radius: 10px; border: 1px solid color-mix(in srgb, var(--rc, #9fe8ff) 45%, transparent); background: rgba(14,14,28,0.75); }
+.satchel .sitem .sic { width: 40px; height: 40px; display: grid; place-items: center; font-size: 20px; border-radius: 8px; color: var(--rc, #9fe8ff); background: color-mix(in srgb, var(--rc, #9fe8ff) 14%, transparent); }
+.satchel .sitem b { display: block; font-size: 14px; } .satchel .sitem b .cnt { display: inline; font-size: 13px; color: var(--rc, #9fe8ff); margin-left: 6px; }
+.satchel .sitem span { display: block; font-size: 12px; color: #c7cfdf; line-height: 1.4; } .satchel .sitem small { display: block; font-size: 11px; color: #8f9ab3; margin-top: 3px; }
+.satchel .sitem ul { margin: 6px 0 0 16px; font-size: 12px; color: #dfe6f3; }
+.satchel .sitem.none, .satchel .sitem.wanted { opacity: 0.45; } .satchel .sitem.delivered { opacity: 0.6; }
+.satchel .tabs { flex-wrap: wrap; }
